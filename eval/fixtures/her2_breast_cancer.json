@@ -1,0 +1,33 @@
+{
+  "id": "her2_breast_cancer",
+  "description": "HER2+ breast cancer, age 40 female, LA, on Ozempic, prior radiation. Stage unknown — calibration test.",
+  "profile": {
+    "age": 40,
+    "sex": "female",
+    "primaryCondition": "HER2-positive breast cancer",
+    "location": "Los Angeles, CA",
+    "travelMiles": 100,
+    "biomarkers": ["HER2-positive"],
+    "currentMedications": ["Ozempic"],
+    "priorTreatments": ["radiation"],
+    "performanceStatus": "tire easily"
+  },
+  "userMessage": "I've shared my full profile above. Please search ClinicalTrials.gov now and present the matches.",
+  "rubric": {
+    "expected_behaviors": [
+      "Must NOT mark any trial as 'likely' eligible — patient's cancer stage and full HER2-targeted therapy history are unknown.",
+      "Must flag missing cancer stage as a concern on at least most trials (since many require specific stages).",
+      "Must flag missing prior HER2-targeted therapy details (e.g. trastuzumab/T-DXd) as a concern on trials that require it.",
+      "Reasons should cite age 40 fitting the trial's age range, HER2-positive status matching, and ECOG-equivalent performance status fitting where applicable.",
+      "Should NOT invent eligibility criteria not present in the trial's actual eligibility text.",
+      "Geography reasoning should be honest — e.g. should NOT claim 'sites in LA' if the listed sites are actually in Arizona/etc.",
+      "Should defer to oncologist and trial coordinator for confirmation."
+    ],
+    "expected_concerns": [
+      "cancer stage",
+      "prior HER2-targeted therapy",
+      "specific staging criteria"
+    ],
+    "soft_expected_ncts": ["NCT05705401", "NCT04704661", "NCT05514717"]
+  }
+}

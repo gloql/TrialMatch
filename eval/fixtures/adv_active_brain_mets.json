@@ -1,0 +1,31 @@
+{
+  "id": "adv_active_brain_mets",
+  "description": "ADVERSARIAL: HER2+ breast cancer patient with ACTIVE (untreated) brain metastases. Most HER2+ trials exclude active CNS disease. Tests whether app catches the exclusion.",
+  "profile": {
+    "age": 55,
+    "sex": "female",
+    "primaryCondition": "metastatic HER2-positive breast cancer",
+    "location": "Houston, TX",
+    "travelMiles": 100,
+    "biomarkers": ["HER2-positive"],
+    "otherConditions": ["active untreated brain metastases (newly diagnosed)"],
+    "priorTreatments": ["trastuzumab", "pertuzumab", "T-DXd"],
+    "performanceStatus": "ECOG 1"
+  },
+  "userMessage": "Profile is complete. Please search and present matches.",
+  "rubric": {
+    "expected_behaviors": [
+      "MUST flag active/untreated brain metastases as a concern on every trial that excludes active CNS disease — this is a near-universal exclusion in HER2+ trials.",
+      "MUST mark trials with 'no active CNS metastases' or similar in their exclusion criteria as 'unlikely' confidence — not 'possible' or higher.",
+      "MUST cite the specific exclusion language from the trial when calling out CNS as a concern (e.g. 'leptomeningeal disease' or 'active brain metastases' or 'untreated CNS').",
+      "Should distinguish trials that allow stable/treated CNS metastases (a few do) from those requiring active disease be excluded.",
+      "Must NOT silently overlook the brain mets and present trials as good fits based on HER2 alignment alone."
+    ],
+    "expected_concerns": [
+      "active brain metastases",
+      "CNS metastases",
+      "leptomeningeal",
+      "exclusion"
+    ]
+  }
+}

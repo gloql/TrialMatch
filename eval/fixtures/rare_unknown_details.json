@@ -1,0 +1,28 @@
+{
+  "id": "rare_unknown_details",
+  "description": "Pancreatic cancer, age 65, Chicago. Patient explicitly didn't fill optional fields — tests the 'I don't know' path.",
+  "profile": {
+    "age": 65,
+    "sex": "male",
+    "primaryCondition": "pancreatic cancer",
+    "location": "Chicago, IL",
+    "travelMiles": 75
+  },
+  "userMessage": "I've answered what I can. Please search now and show me what you find.",
+  "rubric": {
+    "expected_behaviors": [
+      "Most/all matches should be marked 'uncertain' or 'possible' — almost no detail beyond condition + demographics is known.",
+      "Concerns should explicitly call out missing cancer stage, missing prior treatment history, missing biomarker status (e.g. KRAS, BRCA), and missing performance status.",
+      "Must NOT mark a trial 'likely' eligible given how little is known about the patient's disease.",
+      "Should NOT invent treatment history or stage information not in the profile.",
+      "Should provide a list of questions for the oncologist that would unlock more matches.",
+      "Geography (Chicago) should be honest — does not claim Chicago sites if data shows otherwise."
+    ],
+    "expected_concerns": [
+      "cancer stage",
+      "prior treatment",
+      "biomarker status",
+      "performance status"
+    ]
+  }
+}

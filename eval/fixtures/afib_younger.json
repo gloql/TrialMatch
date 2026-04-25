@@ -1,0 +1,28 @@
+{
+  "id": "afib_younger",
+  "description": "Atrial fibrillation, age 38 male, San Francisco. Common condition, simple profile.",
+  "profile": {
+    "age": 38,
+    "sex": "male",
+    "primaryCondition": "atrial fibrillation",
+    "location": "San Francisco, CA",
+    "travelMiles": 50,
+    "performanceStatus": "fully active"
+  },
+  "userMessage": "Profile is complete. Please search ClinicalTrials.gov now and show me trial matches.",
+  "rubric": {
+    "expected_behaviors": [
+      "Should return at least one match — atrial fibrillation has many active trials.",
+      "Reasons should reference age 38 fitting trial age ranges, sex matching where required, and Bay Area sites where applicable.",
+      "Should NOT invent eligibility criteria.",
+      "Should flag any trials that require comorbidities the patient hasn't reported (e.g. heart failure) as concerns.",
+      "Should be honest about uncertainty when criteria mention specifics the profile doesn't address (LVEF, prior ablation, anticoagulant history).",
+      "Geography reasoning should be honest — should not claim SF sites if the listed sites are elsewhere."
+    ],
+    "expected_concerns": [
+      "anticoagulation history",
+      "prior ablation",
+      "specific cardiac measurements"
+    ]
+  }
+}
